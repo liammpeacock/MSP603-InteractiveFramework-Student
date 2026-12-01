@@ -1,6 +1,8 @@
 # Required software
 
-For the unreleased v2.0.0 use the set below. Full v2 runtime/platform acceptance remains pending. Historical Student v1.1.0 uses its published 2.03.14 instructions; do not change an existing assessment project to these versions automatically.
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
+For the published v2.0.0 use the set below. Fresh runtime acceptance covers macOS Apple silicon; Windows has not been freshly accepted. Historical Student v1.1.0 uses its published 2.03.14 instructions; do not change an existing assessment project to these versions automatically.
 
 | Software | Required version |
 | --- | --- |
@@ -8,7 +10,7 @@ For the unreleased v2.0.0 use the set below. Full v2 runtime/platform acceptance
 | FMOD Studio | `2.03.13` |
 | FMOD for Unity | `2.03.13` (pre-integrated in the approved project; reinstall only if integration recovery is required) |
 
-The student project is a single platform-neutral Unity authoring package intended for Windows/Intel x64 and macOS Apple silicon; final v2 cross-platform acceptance remains pending. It is not a prebuilt executable.
+The student project is a single platform-neutral Unity authoring package intended for Windows/Intel x64 and macOS Apple silicon; fresh Windows runtime acceptance remains outstanding. It is not a prebuilt executable.
 
 ## Official download links
 
