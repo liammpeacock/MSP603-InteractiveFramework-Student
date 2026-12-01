@@ -1,5 +1,7 @@
 # Tower-defence vertical slice play guide
 
+> **Version guidance:** Follow your VLE version. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional); [v1.1.0 remains available](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new](WhatsNewV2.md). Back up existing work.
+
 Use this guide to learn the game and deliberately exercise states that can drive your audio work.
 
 ## Play the reference game first
@@ -65,3 +67,7 @@ Test multiple placed towers to confirm spatial separation and instance-specific 
 Select **Pause** in the upper-right corner during gameplay, or press **Escape**, to pause or resume. The pause/settings interfaces provide Master, Music, and SFX volume controls plus Music Enabled and SFX Enabled switches. Your FMOD implementation determines how the supplied control state affects authored events, routing, and VCAs.
 
 If behaviour differs from this guide, use [Troubleshooting and Support](Troubleshooting.md) and record the scene, wave, tower/enemy, expected result, actual result, and reproduction steps.
+
+## v2-only checks
+
+Observe EnemyCount, RunnerCount, GruntCount and ArmouredCount during spawning, removal and restart using Live Update. The browser build was not updated or revalidated for v2.
