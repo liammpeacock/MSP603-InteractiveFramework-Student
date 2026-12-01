@@ -1,5 +1,7 @@
 # FMOD setup — Student v2.0.0
 
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
 v2.0.0 is the optional audio-free upgrade. Existing v1.1.0 users should follow that release's documentation and software requirements.
 
 Use Unity 6000.0.78f1, FMOD Studio 2.03.13 and the included FMOD for Unity 2.03.13. Do not import a second integration or silently upgrade it.
@@ -22,3 +24,7 @@ The mixer separates Gameplay/Music, Gameplay/SFX (Towers/Enemies), Gameplay/Ambi
 Do not copy Lecturer/Canonical source audio or their compiled banks into this assessment project. Old Student reference banks and private Student-Dev banks contain authored audio and are not substitutes for v2's audio-free banks.
 
 Lives is published before LifeLost starts so conditional instruments receive the new value. Sequential Global Scope playlist history is separate and is not reset by this ordering fix. Build a parameter-conditioned countdown if deterministic selection is required.
+
+## You are ready when
+
+All three levels load, banks and events resolve, Live Update shows expected parameter values and resets, and your own authored audio plays after building banks. Expected initial silence in v2 is not a fault.
