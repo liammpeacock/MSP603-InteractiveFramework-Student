@@ -1,13 +1,15 @@
 # Troubleshooting and support
 
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
 ## FMOD transfer or reinstall recovery
 
 FMOD-for-Unity integrations can occasionally become invalid after a project is downloaded, copied, zipped, unzipped, or transferred.
 
-1. Confirm you are using Unity `6000.0.78f1`, FMOD Studio `2.03.13`, and FMOD for Unity `2.03.13`.
+1. Confirm Unity `6000.0.78f1` and matching FMOD Studio/integration: `2.03.13` for v2, `2.03.14` for v1.1.0.
 2. Check whether the FMOD menu and official FMOD components are present. If they are, reconnect your own FMOD Studio project or bank directory in **FMOD > Edit Settings**, rebuild your banks, and refresh Unity before attempting reintegration.
 3. If the FMOD menu/components are genuinely missing or Unity reports FMOD compilation errors, close Unity and FMOD Studio.
-4. Follow the institution-approved recovery method for the exact FMOD for Unity `2.03.13` integration. Do not delete project content or install another version without lecturer guidance.
+4. Follow the institution-approved recovery method for the exact FMOD for Unity integration for your release. Do not delete project content or install another version without lecturer guidance.
 5. Reopen the project in Unity `6000.0.78f1` and allow import/recompilation to finish.
 6. Reconnect only your own FMOD Studio project or bank directory, rebuild banks, refresh events, and complete the verification in [Setting Up FMOD After Downloading the Project](FMODSetupGuide.md#you-are-ready-when).
 
