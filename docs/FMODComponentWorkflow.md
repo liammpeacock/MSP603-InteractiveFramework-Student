@@ -1,5 +1,7 @@
 # FMOD component workflow
 
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
 Use the official FMOD Studio Unity components for visible, Inspector-led authoring. The runtime bridge is an advanced state publisher; it does not replace normal FMOD event, parameter, bank, spatialisation, or mixing work.
 
 ## Native components
@@ -13,7 +15,7 @@ Configure source objects or Prefabs rather than transient runtime clones.
 
 ## Adaptive state and controls
 
-Create the parameters listed in [FMOD Authoring Reference](FMODAuthoringReference.md) exactly. The three volume sliders publish continuous global values. `RTPC_WaveCounter` reports level load, each wave, and the terminal `Victory`/`Defeat` state; it does not secretly start or stop a music event.
+Preserve the supplied parameters listed in [FMOD Authoring Reference](FMODAuthoringReference.md) exactly. The three volume sliders publish continuous global values. `RTPC_WaveCounter` reports level load, each wave, and the terminal `Victory`/`Defeat` state; it does not secretly start or stop a music event.
 
 ## Learning order
 
@@ -28,3 +30,5 @@ Create the parameters listed in [FMOD Authoring Reference](FMODAuthoringReferenc
 Apply the workflow to scene-level music/ambience and interface sources, the Cannon/Archer/Mage/Inferno tower prefabs, Goblin Raider/Goblin Brute/Ruin Knight enemy prefabs, and projectile/Inferno-flame sources as appropriate to your brief.
 
 For first-time connection and recovery instructions, see [Setting Up FMOD After Downloading the Project](FMODSetupGuide.md) and [Troubleshooting and Support](Troubleshooting.md).
+
+For v2 only, observe the four enemy counts in Live Update while spawning and removing enemies; map them to your own creative responses. See [What's new](WhatsNewV2.md).
