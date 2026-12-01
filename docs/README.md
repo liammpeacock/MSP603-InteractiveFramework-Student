@@ -1,6 +1,8 @@
 # MSP603 student documentation index
 
-Each item below is an independently linkable or VLE-embeddable topic. These documents are safe for the student distribution; lecturer reference events, audio assets, assignments, and solution notes are not included.
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
+Each item below is an independently linkable or VLE-embeddable topic. These documents are safe for the student distribution; lecturer reference audio assets and completed solution notes are not included.
 
 Begin with the [Student Guide](StudentGuide.md). These GitHub pages are living documentation; documentation inside a downloaded release ZIP is the frozen snapshot supplied with that package. Canvas/VLE should link to these pages for current guidance and separately to the approved release asset for the project download.
 
