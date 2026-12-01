@@ -1,5 +1,7 @@
 # MSP603 Student Guide
 
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
 ## Start here
 
 The **MSP603 Interactive Framework v2.0.0** is a playable, three-level tower-defence vertical slice for MSP603 Game Sound & Music. It gives you a working game in which you can design, implement, test, and evaluate interactive audio without first building the gameplay systems yourself.
@@ -32,3 +34,7 @@ Use [Troubleshooting and Support](Troubleshooting.md) first. If the issue persis
 ## Academic integrity
 
 Your FMOD events, sound design, parameter mapping, and creative decisions are your work. AI output and technical examples can be incomplete; verify them and follow the university's current academic-integrity and AI-use policy.
+
+## New in v2.0.0
+
+Four new global enemy-count parameters are available: EnemyCount, RunnerCount, GruntCount and ArmouredCount. See [What's new](WhatsNewV2.md) for details and existing versus improved features.
