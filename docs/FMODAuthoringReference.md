@@ -1,5 +1,7 @@
 # MSP603 FMOD authoring reference
 
+> **Version guidance:** Use the version specified by your VLE. [Download Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip) (optional upgrade), or retain [v1.1.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/tag/v1.1.0). See [What's new in v2.0.0](WhatsNewV2.md) for version-specific features and software. Never overwrite existing assessment work.
+
 This is the student-safe catalogue of framework opportunities. It identifies what Unity publishes without revealing lecturer reference event assignments, source audio, banks, or completed sound-design choices.
 
 ## Required published parameters
@@ -14,6 +16,19 @@ This is the student-safe catalogue of framework opportunities. It identifies wha
 | `TowerType` | Local labelled | `Cannon`, `Archer`, `Inferno`, `Mage` on tower authoring Prefabs. |
 | `UpgradeLevel` | Local labelled | `1`, `2`, `3` for tower state work. |
 | `Activity` | Local labelled | `Idle`, `Firing`, `Targeting` for tower state work. |
+
+## New in v2.0.0 — enemy population parameters
+
+| Parameter | Type | Values / use |
+| --- | --- | --- |
+| `EnemyCount` | Global continuous | 0–60; total active enemies |
+| `RunnerCount` | Global continuous | 0–60; active runners |
+| `GruntCount` | Global continuous | 0–60; active grunts |
+| `ArmouredCount` | Global continuous | 0–60; active armoured enemies |
+
+All four default to 0, are game-controlled and reset with gameplay lifecycle. **Only available in [Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip).**
+
+Existing v1.1.0 and v2 features include global labelled `Paused` (Paused/Unpaused) and local continuous `Proximity` (0–1); Proximity is parameter-driven, not automatic 3D spatialisation.
 
 ## Authoring surfaces
 
@@ -69,7 +84,7 @@ The canonical enemy types are **Goblin Raider**, **Goblin Brute**, and **Ruin Kn
 - Enemy prefabs expose movement-started, damaged, and died UnityEvents.
 - The framework publishes enemy movement start/stop state for persistent movement or foley work.
 
-No approved global enemy-type parameter is supplied; use the separate enemy source prefabs where type-specific behaviour is required.
+In v1.1.0 no global enemy-count parameters are supplied; use separate enemy source prefabs. In v2.0.0 the four new global counts below are available.
 
 ## Music, ambience, outcomes, and interface
 
