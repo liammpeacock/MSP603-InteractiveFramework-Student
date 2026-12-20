@@ -12,7 +12,7 @@ This is the student-safe catalogue of framework opportunities. It identifies wha
 | `RTPC_Music_Volume` | Global continuous | `0`–`100`; driven by Music volume controls. |
 | `RTPC_SFX_Volume` | Global continuous | `0`–`100`; driven by SFX volume controls. |
 | `RTPC_WaveCounter` | Global labelled | `Wave0`, `Wave1`, `Wave2`, `Wave3`, `Wave4`, `Victory`, `Defeat`. |
-| `Lives` | Global discrete | `0`–`20`; published at level start and on life loss. |
+| `Lives` | Global continuous | `0`–`20`; published at level start and on life loss. |
 | `TowerType` | Local labelled | `Cannon`, `Archer`, `Inferno`, `Mage` on tower authoring Prefabs. |
 | `UpgradeLevel` | Local labelled | `1`, `2`, `3` for tower state work. |
 | `Activity` | Local labelled | `Idle`, `Firing`, `Targeting` for tower state work. |
@@ -22,9 +22,9 @@ This is the student-safe catalogue of framework opportunities. It identifies wha
 | Parameter | Type | Values / use |
 | --- | --- | --- |
 | `EnemyCount` | Global continuous | 0–60; total active enemies |
-| `RunnerCount` | Global continuous | 0–60; active runners |
-| `GruntCount` | Global continuous | 0–60; active grunts |
-| `ArmouredCount` | Global continuous | 0–60; active armoured enemies |
+| `RunnerCount` | Global continuous | 0–60; active Goblin Raiders (`GoblinRaider`) |
+| `GruntCount` | Global continuous | 0–60; active Goblin Brutes (`GoblinBrute`) |
+| `ArmouredCount` | Global continuous | 0–60; active Ruin Knights (`RuinKnight`) |
 
 All four default to 0, are game-controlled and reset with gameplay lifecycle. **Only available in [Student v2.0.0](https://github.com/liammpeacock/MSP603-InteractiveFramework-Student/releases/download/v2.0.0/MSP603-Student-v2.0.0.zip).**
 
@@ -84,7 +84,7 @@ The canonical enemy types are **Goblin Raider**, **Goblin Brute**, and **Ruin Kn
 - Enemy prefabs expose movement-started, damaged, and died UnityEvents.
 - The framework publishes enemy movement start/stop state for persistent movement or foley work.
 
-In v1.1.0 no global enemy-count parameters are supplied; use separate enemy source prefabs. In v2.0.0 the four new global counts below are available.
+In v1.1.0 no global enemy-count parameters are supplied; use separate enemy source prefabs. In v2.0.0 the four new global counts listed above are available.
 
 ## Music, ambience, outcomes, and interface
 
